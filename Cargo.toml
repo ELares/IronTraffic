@@ -146,7 +146,7 @@ rcgen = "0.14.8"
 # milestone in this tree yet, so `ws-upgrade-handshake` (#203) pins it here. Also the mandatory
 # `CertID` identifier hash RFC 6960 section 4.1.1 specifies for OCSP
 # (`ocsp-staple-validation-and-updater`, #122); never used as a signature algorithm.
-sha1 = "0.10"
+sha1 = "0.11"
 # `ConstantTimeEq` for comparing the recomputed Sec-WebSocket-Accept against
 # the value the upstream sent, per the workspace's `constant-time-secrets`
 # invariant lint. Not pinned by an earlier milestone in this tree yet, so
